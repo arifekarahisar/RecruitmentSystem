@@ -1,0 +1,87 @@
+﻿@using RecruitmentSystem2.Models
+
+@{
+    ViewBag.Title = "AddNewEntry";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@Styles.Render("~/Content/update.css")
+
+<section class="u-align-center u-clearfix u-section-1" id="sec-f4fc">
+    <div class="u-clearfix u-sheet u-sheet-1">
+        <h1 class="u-align-center u-custom-font u-font-open-sans u-text u-text-custom-color-1 u-text-default u-text-1">New Ent​ry </h1>
+        <div class="u-form u-form-1">
+            <form action="" method="post" class="u-clearfix u-form-spacing-10 u-form-vertical u-inner-form" source="custom" name="form" style="padding: 10px;">
+                <input type="hidden" id="siteId" name="siteId" value="2233926280">
+                <input type="hidden" id="pageId" name="pageId" value="28101062">
+                <div class="u-form-group u-form-name u-form-partition-factor-4">
+                    <label for="name-d007" class="u-label u-text-custom-color-1">Vacancy Reason:</label>
+                    <input type="text" placeholder="Vacancy Reason" id="name-d007" name="vacancy_reason" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" required="" maxlength="50">
+                </div>
+                <div class="u-form-group u-form-partition-factor-4 u-form-select u-form-group-2">
+                    <label for="select-d8e9" class="u-label u-text-custom-color-1">Candidate Priority:</label>
+                    <div class="u-form-select-wrapper">
+                        <select id="select-d8e9" name="candidate_priority" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" required="required">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                        </select>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="12" version="1" class="u-caret"><path fill="currentColor" d="M4 8L0 4h8z"></path></svg>
+                    </div>
+                </div>
+                <div class="u-form-group u-form-partition-factor-4 u-form-select u-form-group-3">
+                    <label for="select-1dc7" class="u-label u-text-custom-color-1">PR Status:</label>
+                    <div class="u-form-select-wrapper">
+                        <select id="select-1dc7" name="pr_status" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" required="required">
+                            <option value="OK">OK</option>
+                            <option value="Hold">Hold</option>
+                        </select>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="12" version="1" class="u-caret"><path fill="currentColor" d="M4 8L0 4h8z"></path></svg>
+                    </div>
+                </div>
+                <div class="u-form-date u-form-group u-form-partition-factor-4 u-form-group-4">
+                    <label for="date-9a85" class="u-label u-text-custom-color-1">Requisition Date:</label>
+                    <input type="date" placeholder="MM/DD/YYYY" id="date-9a85" name="requistion_date" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white">
+                </div>
+                <div class="u-form-group u-form-partition-factor-4">
+                    <label for="email-d007" class="u-label u-text-custom-color-1">Candidate Source:</label>
+                    <input type="text" placeholder="Candidate Source" id="email-d007" name="candidate_source" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" required="required" maxlength="10">
+                </div>
+                <div class="u-form-group u-form-partition-factor-4 u-form-group-6">
+                    <label for="text-6830" class="u-label u-text-custom-color-1">Candidate Unit:</label>
+                    <input type="text" placeholder="Candidate Unit" id="text-6830" name="candidate_unit" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" maxlength="50" required="required">
+                </div>
+                <div class="u-form-group u-form-partition-factor-4 u-form-group-7">
+                    <label for="text-5014" class="u-label u-text-custom-color-1">Position:</label>
+                    <input type="text" placeholder="Position" id="text-5014" name="position" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" required="required" maxlength="50">
+                </div>
+                <div class="u-form-group u-form-partition-factor-4 u-form-select u-form-group-8">
+                    <label for="select-b9ba" class="u-label u-text-custom-color-1">Collar Type</label>
+                    <div class="u-form-select-wrapper">
+                        <select id="select-b9ba" name="collar_Type" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" required="required">
+                            <option value="W/C">White Collar</option>
+                            <option value="M/C">Blue Collar</option>
+                            <option value="B/C">Black Collar</option>
+                        </select>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="12" version="1" class="u-caret"><path fill="currentColor" d="M4 8L0 4h8z"></path></svg>
+                    </div>
+                </div>
+                <div class="u-form-group u-form-partition-factor-2 u-form-group-9">
+                    <label for="text-6116" class="u-label u-text-custom-color-1">Candidate Name:</label>
+                    <input type="text" placeholder="Candidate Name" id="text-6116" name="candidate_name" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" maxlength="50">
+                </div>
+                <div class="u-form-group u-form-partition-factor-2 u-form-group-10">
+                    <label for="text-feaf" class="u-label u-text-custom-color-1">Status Note:</label>
+                    <input type="text" placeholder="Status Note" id="text-feaf" name="status_note" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" maxlength="100">
+                </div>
+                <div class="u-form-group u-form-textarea u-form-group-11">
+                    <label for="textarea-1ace" class="u-label u-text-custom-color-1">Extra Notes:</label>
+                    <textarea rows="3" cols="50" id="textarea-1ace" name="note" placeholder="Extra Notes" class="u-border-1 u-border-grey-30 u-input u-input-rectangle u-white" maxlength="100"></textarea>
+                </div>
+                <button type="submit" class="u-align-left u-form-submit u-custom-color-1 btn btn-success">
+                    ADD<br>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>

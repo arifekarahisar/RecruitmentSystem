@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="RecruitmentSystemModelStoreContainer" CdmEntityContainer="RecruitmentSystemEntities">
+    <EntitySetMapping Name="open_position">
+      <EntityTypeMapping TypeName="RecruitmentSystemModel.open_position">
+        <MappingFragment StoreEntitySet="open_position">
+          <ScalarProperty Name="entry_id" ColumnName="entry_id" />
+          <ScalarProperty Name="vacancy_reason" ColumnName="vacancy_reason" />
+          <ScalarProperty Name="candidate_priority" ColumnName="candidate_priority" />
+          <ScalarProperty Name="pr_status" ColumnName="pr_status" />
+          <ScalarProperty Name="requistion_date" ColumnName="requistion_date" />
+          <ScalarProperty Name="candidate_source" ColumnName="candidate_source" />
+          <ScalarProperty Name="candidate_unit" ColumnName="candidate_unit" />
+          <ScalarProperty Name="position" ColumnName="position" />
+          <ScalarProperty Name="collar_Type" ColumnName="collar_Type" />
+          <ScalarProperty Name="candidate_name" ColumnName="candidate_name" />
+          <ScalarProperty Name="status_note" ColumnName="status_note" />
+          <ScalarProperty Name="note" ColumnName="note" />
+          <ScalarProperty Name="active_flag" ColumnName="active_flag" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

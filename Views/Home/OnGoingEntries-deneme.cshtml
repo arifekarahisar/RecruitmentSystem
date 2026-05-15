@@ -1,0 +1,69 @@
+﻿@using RecruitmentSystem2.Models
+@model List<open_position>
+
+@{
+    ViewBag.Title = "Deneme";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@Styles.Render("~/Content/table.css")
+<link rel="stylesheet" href="http://cdn.datatables.net/1.10.12/jquery.dataTables.min.css">
+<script type="text/javascript" src="https://code.jquery.com/jquery-1.12.3.min.js"></script>
+<script type="text/javascript" src="https://cdn.datatables.net/1.10.12/js/jquery.dataTables.min.js"></script>
+
+<section class="u-align-center u-clearfix u-section-1" id="sec-f4fc">
+    <div class="u-clearfix u-sheet u-sheet-1">
+        <h1 class="u-align-center u-custom-font u-font-open-sans u-text u-text-custom-color-1 u-text-default u-text-1">On-Going Job Applications </h1>
+        <script type="text/javascript">
+            @(document).ready(function ()){
+                @("<mytable>").DataTable();
+            }
+        </script>
+    </div>
+</section>
+
+
+
+<table id="entries" class="u-table-entity u-table-entity-1">
+    <colgroup>
+        <col width="9%">
+        <col width="7%">
+        <col width="7%">
+        <col width="9%">
+        <col width="9%">
+        <col width="11%">
+        <col width="9.2%">
+        <col width="7%">
+        <col width="9%">
+        <col width="11%">
+    </colgroup>
+    <tbody class="u-table-alt-palette-1-light-3 u-table-body">
+        <tr style="height: 65px;">
+            <td class="u-align-left u-table-cell u-table-cell-1">Vacancy Reason</td>
+            <td class="u-align-left u-table-cell u-table-cell-2">Priority</td>
+            <td class="u-align-left u-table-cell u-table-cell-3">PR</td>
+            <td class="u-align-left u-table-cell u-table-cell-4">Requisition Date</td>
+            <td class="u-align-left u-table-cell u-table-cell-5">Source</td>
+            <td class="u-align-left u-table-cell u-table-cell-6">Unit</td>
+            <td class="u-align-left u-table-cell u-table-cell-7">Position</td>
+            <td class="u-align-left u-table-cell u-table-cell-8">Collar Type</td>
+            <td class="u-align-left u-table-cell u-table-cell-9">Candidate</td>
+            <td class="u-align-left u-table-cell u-table-cell-10">Status</td>
+        </tr>
+        @foreach (open_position entry in Model)
+        {
+            <tr style="height: 65px;">
+                <td class="u-table-cell">@entry.vacancy_reason</td>
+                <td class="u-table-cell">@entry.candidate_priority</td>
+                <td class="u-table-cell">@entry.pr_status</td>
+                <td class="u-table-cell">@entry.requistion_date</td>
+                <td class="u-table-cell">@entry.candidate_source</td>
+                <td class="u-table-cell">@entry.candidate_unit</td>
+                <td class="u-table-cell">@entry.position</td>
+                <td class="u-table-cell">@entry.collar_Type</td>
+                <td class="u-table-cell">@entry.candidate_name</td>
+                <td class="u-table-cell">@entry.status_note</td>
+            </tr>
+        }
+    </tbody>
+</table>

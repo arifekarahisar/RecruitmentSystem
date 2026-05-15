@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="RecruitmentSystemModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="open_position">
+    <Key>
+      <PropertyRef Name="entry_id" />
+    </Key>
+    <Property Name="entry_id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="vacancy_reason" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="candidate_priority" Type="int" Nullable="false" />
+    <Property Name="pr_status" Type="varchar" MaxLength="5" Nullable="false" />
+    <Property Name="requistion_date" Type="varchar" MaxLength="10" />
+    <Property Name="candidate_source" Type="varchar" MaxLength="10" Nullable="false" />
+    <Property Name="candidate_unit" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="position" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="collar_Type" Type="varchar" MaxLength="3" Nullable="false" />
+    <Property Name="candidate_name" Type="varchar" MaxLength="50" />
+    <Property Name="status_note" Type="varchar" MaxLength="100" />
+    <Property Name="note" Type="varchar" MaxLength="150" />
+    <Property Name="active_flag" Type="bit" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="RecruitmentSystemModelStoreContainer">
+    <EntitySet Name="open_position" EntityType="Self.open_position" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

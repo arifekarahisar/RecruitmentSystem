@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31515.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecruitmentSystem2", "RecruitmentSystem2.csproj", "{B10B4E32-3D4E-4578-97F2-7B196A533DDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B10B4E32-3D4E-4578-97F2-7B196A533DDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B10B4E32-3D4E-4578-97F2-7B196A533DDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B10B4E32-3D4E-4578-97F2-7B196A533DDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B10B4E32-3D4E-4578-97F2-7B196A533DDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B744D0D-3ACB-469F-95BA-AA3F158639EB}
+	EndGlobalSection
+EndGlobal

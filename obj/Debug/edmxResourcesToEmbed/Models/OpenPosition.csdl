@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="RecruitmentSystemModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="open_position">
+    <Key>
+      <PropertyRef Name="entry_id" />
+    </Key>
+    <Property Name="entry_id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="vacancy_reason" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="candidate_priority" Type="Int32" Nullable="false" />
+    <Property Name="pr_status" Type="String" MaxLength="5" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="requistion_date" Type="String" MaxLength="10" FixedLength="false" Unicode="false" />
+    <Property Name="candidate_source" Type="String" MaxLength="10" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="candidate_unit" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="position" Type="String" MaxLength="50" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="collar_Type" Type="String" MaxLength="3" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="candidate_name" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="status_note" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="note" Type="String" MaxLength="150" FixedLength="false" Unicode="false" />
+    <Property Name="active_flag" Type="Boolean" Nullable="false" />
+  </EntityType>
+  <EntityContainer Name="RecruitmentSystemDBCon" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="open_position" EntityType="Self.open_position" />
+  </EntityContainer>
+</Schema>
